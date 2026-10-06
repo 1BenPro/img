@@ -1,0 +1,7 @@
+<ul>
+  {% for node in site.pages %}
+    {% if node.url != "/" %}
+      <li><a href="{{ node.url | relative_url }}">{{ node.title | default: node.url }}</a></li>
+    {% endif %}
+  {% endfor %}
+</ul>
